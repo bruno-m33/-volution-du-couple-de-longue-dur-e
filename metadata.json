@@ -1,0 +1,8 @@
+{
+  "name": "Observatoire des Couples",
+  "description": "Recherche académique mondiale sur les relations de couple de longue durée des 3 derniers mois.",
+  "requestFramePermissions": [
+    "clipboard-write"
+  ],
+  "majorCapabilities": []
+}
